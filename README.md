@@ -62,9 +62,8 @@ The resulting solution is injected directly into the model’s parameters.
 
 ### 4. Loss Function
 
-A custom metric based on a weighted coefficient of determination (R²-like metric) is implemented to emphasize certain targets more than others:
+This Kaggle competition is scored on a custom metric based on a weighted coefficient of determination (R²-like metric) to emphasize certain targets more than others:
 
 weights = [0.1, 0.1, 0.1, 0.5, 0.2]
-
 
 This weighting scheme prioritizes higher-value targets and the loss is computed as a normalized residual-to-variance ratio.
